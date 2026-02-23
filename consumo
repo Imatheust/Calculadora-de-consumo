@@ -1,0 +1,23 @@
+README.md
+# Calculadora de Consumo
+
+API REST desenvolvida com Spring Boot para cálculo e gerenciamento de consumo.
+
+## 🚀 Tecnologias utilizadas
+
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- Maven
+
+## 📂 Estrutura do Projeto
+
+
+## ▶ Como executar o projeto
+
+1. Clonar o repositório
+2. Executar:
+
+## 📌 Objetivo
+
+Projeto criado para fins de estudo e prática de desenvolvimento backend com Java e Spring Boot.
